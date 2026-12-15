@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "name": "edu-keyan shared thresholds",
+    "version": "2.0.0",
+    "updated": "2026-12-15",
+    "note": "建议值 != 硬性规定；hard=true 的才可作否决判据。政策数字须以当年官方通知为准。"
+  },
+  "name": {
+    "recommended_max": 20,
+    "hard_max": 25,
+    "micro_max": 25,
+    "main_with_sub_max": 40
+  },
+  "team_size": {
+    "sichuan_apply_max": 6,
+    "sichuan_final_max": 7,
+    "digital_max_incl_leader": 7
+  },
+  "word_count": {
+    "shenbaoshu_plan": [5000, 8000],
+    "shenbaoshu_micro": [3000, 5000],
+    "fangan": [5000, 10000],
+    "kaiti": [4000, 7000],
+    "jieti_plan": [15000, 20000],
+    "jieti_micro": [5000, 10000],
+    "huoye_max": 7000,
+    "xuanti_note_max": 300
+  },
+  "reference": {
+    "min_count": 15,
+    "recent5y_ratio": 0.5,
+    "recent5y_ratio_apply": 0.7,
+    "core_ratio": 0.3,
+    "core_ratio_apply": 0.6
+  },
+  "plagiarism": {
+    "jieqi_pass": 0.20,
+    "jieqi_fail": 0.30,
+    "submission": 0.15
+  },
+  "forbidden_name_words": ["浅谈", "初探", "刍议", "略论", "试论", "之我见", "关于"],
+  "anonymity_words": ["我校", "本单位", "本校", "我园", "我班"],
+  "rubrics": {
+    "lixiang_100": {
+      "label": "立项评审（四川教育信息技术条线）",
+      "dimensions": {
+        "选题价值性": 30,
+        "方案可行性": 40,
+        "成果创新性": 30
+      },
+      "sub": {
+        "研究目标与内容": 15,
+        "研究步骤与方法": 10,
+        "论证逻辑": 5,
+        "团队与保障": 10
+      }
+    },
+    "shenbaoshu_10": {
+      "label": "申报书自评（KB2）",
+      "dimensions": {
+        "选题价值": 1.5,
+        "选题创新": 1.5,
+        "目标明确": 1.0,
+        "内容具体": 1.5,
+        "方法适切": 1.0,
+        "逻辑严密": 0.5,
+        "创新可行": 0.5,
+        "成果明确": 0.5,
+        "前期积累": 1.0,
+        "条件保障": 1.0
+      },
+      "veto": ["选题无价值", "论证不可行", "内容空泛", "剽窃抄袭", "文不对题", "格式混乱"],
+      "bonus_max": 2.0
+    },
+    "zhongqi_6": {
+      "label": "中期评估（主用，六维）",
+      "dimensions": {
+        "研究方案执行": 10,
+        "研究条件": 15,
+        "研究过程": 20,
+        "课题资料": 20,
+        "阶段成果": 15,
+        "研究效果": 20
+      }
+    },
+    "zhongqi_5": {
+      "label": "中期评估（备查，五维）",
+      "dimensions": {
+        "研究方案执行": 10,
+        "研究条件": 10,
+        "研究过程": 30,
+        "课题资料": 20,
+        "阶段成果": 30
+      }
+    },
+    "jieti_sichuan_100": {
+      "label": "结题鉴定（四川 100 分制）",
+      "dimensions": {
+        "选题价值": 20,
+        "科学性": 10,
+        "研究过程": 30,
+        "研究结果": 30,
+        "规范性": 10
+      }
+    },
+    "xuanti_100": {
+      "label": "选题自评（10 项×10 分）",
+      "items": ["问题真实性", "范围聚焦度", "文献准备度", "创新程度", "实践价值",
+                "方法适当性", "时间可行性", "资料可获性", "团队支持度", "伦理合规性"]
+    },
+    "tools": {
+      "xuanti_diag_25": {"max": 25, "bands": {"优秀": [21, 25], "良好": [16, 20], "需改进": [10, 15], "不通过": [5, 9]}},
+      "shenbaoshu_check_100": {"max": 100, "bands": {"可提交": [80, 100], "需修改": [60, 79], "重写": [0, 59]}},
+      "process_health_50": {"max": 50, "bands": {"健康": [40, 50], "亚健康": [30, 39], "不健康": [0, 29]}},
+      "collab_5": {"bands": {"高效能": [4.0, 5.0], "基本健康": [3.0, 3.99], "需关注": [2.0, 2.99], "警告": [0, 1.99]}}
+    },
+    "grades_zhongqi": {"优秀": [85, 100], "良好": [75, 84], "合格": [60, 74], "不合格": [0, 59]}
+  },
+  "stats": {
+    "cronbach_alpha": {"pass": 0.7, "good": 0.8, "excellent": 0.9, "reject_below": 0.6},
+    "citc_min": 0.3,
+    "i_cvi_min": 0.78,
+    "kmo_min": 0.6,
+    "bartlett_p_max": 0.05,
+    "cr_t_min": 3.0,
+    "t_p": {"significant": 0.05, "highly": 0.01},
+    "effect_size_d": {"small": 0.3, "medium": 0.8},
+    "return_rate_min": 0.80,
+    "missing_rate_max": 0.15,
+    "observer_agreement_min": 0.80,
+    "sample": {"descriptive_min": 100, "group_min": 30, "interview": [5, 15], "observation_lessons_min": 6, "pretest_min": 30},
+    "questionnaire": {"items": [20, 30], "minutes": [10, 15], "primary_max_minutes": 20, "secondary_max_minutes": 15},
+    "single_item_blank_max": 0.05,
+    "action_research": {"rounds": [2, 3], "weeks_per_round": [3, 8]},
+    "experiment": {"min_weeks": 8, "sample_buffer": 0.3}
+  },
+  "policy_sichuan": {
+    "period_years": {"major": 3, "key": 2, "general": 2},
+    "funding_wan": {"major": 10, "key": 5, "general": 0},
+    "milestones": {"kaiti_months": 3, "zhongqi_years_max": 2, "jieti_years_max": 4},
+    "penalty": {"chexiao_ban_years": 3, "misconduct_ban_years": 5},
+    "limits": {"host_max": 1, "member_max_per_year": 2}
+  }
+}
