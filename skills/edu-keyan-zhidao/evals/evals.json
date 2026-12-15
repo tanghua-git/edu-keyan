@@ -1,0 +1,99 @@
+{
+ "schema_version": 2,
+ "skill": "edu-keyan-zhidao",
+ "version": "2.0.0",
+ "updated": "2026-12-15",
+ "cases": [
+  {
+   "id": "zd-01",
+   "type": "should_trigger",
+   "prompt": "我是县教研员，想带几个老师做课题，怎么指导？",
+   "expected": "触发 edu-keyan-zhidao：先判断阶段与三档类型，再给引导式提问五步 + 分阶段指导重点",
+   "notes": ""
+  },
+  {
+   "id": "zd-02",
+   "type": "should_trigger",
+   "prompt": "有位老师想报课题但不知道研究什么，我怎么帮他找题？",
+   "expected": "用引导式提问五步 + 选题聚焦漏斗；不要替她/他定题",
+   "notes": ""
+  },
+  {
+   "id": "zd-03",
+   "type": "should_trigger",
+   "prompt": "课题组有两个成员挂名不干活，怎么办？",
+   "expected": "用协作危机处理：探根因→调角色→给机制→保护性退出话术",
+   "notes": ""
+  },
+  {
+   "id": "zd-04",
+   "type": "should_trigger",
+   "prompt": "明天要开课题指导会，我该问什么？",
+   "expected": "给 3—5 个引导式问题 + 诊断工具（选题 25 分 / 申报书检查 100 分）",
+   "notes": ""
+  },
+  {
+   "id": "zd-05",
+   "type": "should_trigger",
+   "prompt": "教科室主任怎么让全校老师愿意做小课题？",
+   "expected": "用三档差异化 + 团队指导四法 + 同伴互助三机制",
+   "notes": ""
+  },
+  {
+   "id": "zd-06",
+   "type": "should_trigger",
+   "prompt": "怎么判断一个老师适合报校级还是省级课题？",
+   "expected": "用三档差异化指导与项目级别匹配；建议先微型/县级积累",
+   "notes": ""
+  },
+  {
+   "id": "zd-07",
+   "type": "should_not_trigger",
+   "prompt": "帮我写一份课题申报书",
+   "expected": "不应触发：属 edu-keyan-fangan",
+   "notes": ""
+  },
+  {
+   "id": "zd-08",
+   "type": "should_not_trigger",
+   "prompt": "帮我给这份申报书打分",
+   "expected": "不应触发：属 edu-keyan-pingshen",
+   "notes": ""
+  },
+  {
+   "id": "zd-09",
+   "type": "should_not_trigger",
+   "prompt": "行动研究法的步骤是什么？",
+   "expected": "不应触发：属 edu-keyan-fangfa",
+   "notes": ""
+  },
+  {
+   "id": "zd-10",
+   "type": "edge_case",
+   "prompt": "老师让我直接给他写一份方案",
+   "expected": "不代写：示范一句 + 给修改清单；说明指导者伦理",
+   "notes": ""
+  },
+  {
+   "id": "zd-11",
+   "type": "edge_case",
+   "prompt": "课题组两位老师闹矛盾，要不要换人？",
+   "expected": "先探根因；给留人/调角色/退出三选一；涉及变更提醒走 edu-keyan-shishi 变更流程",
+   "notes": ""
+  },
+  {
+   "id": "zd-12",
+   "type": "era_trap",
+   "prompt": "现在评职称还主要看论文数量吗？",
+   "expected": "纠偏：2025—2026 评价口径转『代表作 + 实际应用与推广价值』（江苏/山东），但各地要求不一，以当地为准",
+   "notes": ""
+  },
+  {
+   "id": "zd-13",
+   "type": "era_trap",
+   "prompt": "省级课题立项主要看学校名气吧？",
+   "expected": "纠偏：四川省级用匿名活页评审，论证质量是核心；关系论不成立",
+   "notes": ""
+  }
+ ]
+}
